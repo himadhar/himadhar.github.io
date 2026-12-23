@@ -5,18 +5,20 @@ permalink: /sanchalan/
 ---
 
 <h2 style="display: flex; gap: 16px; align-items: center; margin-bottom: 1em;">
-  <img src="{{ site.baseurl }}/assets/apps/sanchalan/splash-icon.png" alt="Samay Sarathi logo" width="60" height="60" style="vertical-align: middle;" />
+  <img src="{{ site.baseurl }}/assets/apps/sanchalan/splash-icon.png" alt="Sanchalan logo" width="60" height="60" style="vertical-align: middle;" />
 Sanchalan — Samay Sarathi</h2>
 
-<p>This page describes <strong>Samay Sarathi</strong> (published under the <strong>Sanchalan</strong> product page), a mobile app for structured, timed session plans on iPhone and Android — offline, on-device, and without an account.</p>
+<p><strong>Sanchalan</strong> (Samay Sarathi) is a mobile app for running structured, timed session plans on iPhone and Android. It works offline and keeps your data on your device, with an optional Google Sheets sync for teams that want a shared log.</p>
 
 <p><strong>Support:</strong> For questions, feedback, or assistance, contact us at <a href="mailto:sukashi.labs+support@gmail.com">sukashi.labs+support@gmail.com</a>.</p>
+
+<p><strong>Privacy Policy:</strong> <a href="{{ site.baseurl }}/sanchalan/privacy/">Read the Sanchalan privacy policy</a>.</p>
 
 <hr />
 
 <h2>What the app does</h2>
 
-<p>Samay Sarathi runs session plans end-to-end on your phone: <strong>plan → run → log → share</strong>. One workflow supports personal routines and facilitated group programs.</p>
+<p>Sanchalan runs session plans end-to-end on your phone: <strong>plan → schedule → run → log → share</strong>. One workflow supports personal routines and facilitated group programs.</p>
 
 <table>
   <thead>
@@ -28,11 +30,15 @@ Sanchalan — Samay Sarathi</h2>
   <tbody>
     <tr>
       <td><strong>Offline-first</strong></td>
-      <td>Primary actions work without a network. No cloud sync, no accounts.</td>
+      <td>Every core action works without a network. No Sanchalan account, no sign-up.</td>
     </tr>
     <tr>
       <td><strong>Privacy-first</strong></td>
-      <td>No analytics, telemetry, or crash reporting in the MVP. Participant names never leave the device or appear on shared cards.</td>
+      <td>No analytics, telemetry, or crash reporting. Participant names never leave the device or appear on shared cards.</td>
+    </tr>
+    <tr>
+      <td><strong>Optional sync</strong></td>
+      <td>Connect a Google account to copy session logs to a Google spreadsheet you choose. Off by default.</td>
     </tr>
     <tr>
       <td><strong>Phone-only</strong></td>
@@ -45,12 +51,13 @@ Sanchalan — Samay Sarathi</h2>
   </tbody>
 </table>
 
-<h3>Activities</h3>
+<h3>Library</h3>
 
 <ul>
-  <li>Create activities with a name and default duration; edit or delete your activities.</li>
-  <li>Three seed activities ship on first install (Warm-up, Main activity, Break) so you can run a session immediately.</li>
-  <li>Activities are snapshotted into plan steps when you create a plan — editing an activity later does not change plans that already used it.</li>
+  <li><strong>Activities:</strong> create activities with a name and default duration. Three seed activities (Warm-up, Main activity, Break) let you run a session immediately.</li>
+  <li><strong>Games:</strong> a built-in collection of games grouped by category, each with a description and optional meaning and aim. Add, edit, and reorder your own games and categories.</li>
+  <li><strong>Personal:</strong> your own items, such as yoga or meditation, to attach to scheduled sessions.</li>
+  <li>Activities are copied into plan steps when you build a plan — editing an activity later does not change plans that already used it.</li>
 </ul>
 
 <h3>Plans</h3>
@@ -59,6 +66,15 @@ Sanchalan — Samay Sarathi</h2>
   <li>Build a plan by ordering activities or ad-hoc steps; each step has a name and duration; total time is the sum of steps.</li>
   <li>Saved plans are <strong>immutable</strong> — to change a plan, duplicate it and save the duplicate.</li>
   <li>Archive plans to hide them without deleting; plans referenced by session logs cannot be hard-deleted.</li>
+</ul>
+
+<h3>Scheduling</h3>
+
+<ul>
+  <li>Schedule any plan for a specific date and time, as often as you like.</li>
+  <li>Add notes to each activity in a schedule (for example, “Yoga with John”) and attach games or personal items.</li>
+  <li>Upcoming schedules appear on the Plans tab; reminders arrive 15 minutes before and at the start time.</li>
+  <li>A session started from a schedule shows each activity’s notes and attached items while it runs.</li>
 </ul>
 
 <h3>Sessions (runner)</h3>
@@ -75,7 +91,17 @@ Sanchalan — Samay Sarathi</h2>
 <ul>
   <li>Each finished session produces a log with an immutable link to the plan and start/end times.</li>
   <li>You can later edit enrichment fields (participant counts or names, minutes-of-meeting notes, custom metadata). Plan reference and timestamps stay fixed.</li>
-  <li><strong>Participants:</strong> optional count mode (by category) or name mode (names stay on-device and are never exported).</li>
+  <li><strong>Participants:</strong> optional count mode (by category) or name mode (names stay on-device and are never exported or synced).</li>
+</ul>
+
+<h3>Google Sheets sync (optional)</h3>
+
+<ul>
+  <li>In Settings → Google Sheets sync, connect your Google account and create a spreadsheet or link one that was shared with you.</li>
+  <li>Each plan gets its own tab, with one row per session: date, times, duration, participant counts, notes, and activities.</li>
+  <li>Edits to participant counts or notes made in the spreadsheet come back into the app on the next sync.</li>
+  <li>Sync runs when you open the app, after a session ends, or when you tap <strong>Sync now</strong>. Data goes directly between your phone and Google — never through our servers.</li>
+  <li><strong>Only participant counts are synced; names never leave your device.</strong> Disconnect at any time to revoke access.</li>
 </ul>
 
 <h3>Share as image</h3>
@@ -102,101 +128,4 @@ Sanchalan — Samay Sarathi</h2>
 
 <hr />
 
-<h2>Privacy Policy</h2>
-
-<p><em>Last updated: May 2026</em></p>
-
-<h3>1. Application overview</h3>
-
-<p><strong>Samay Sarathi</strong> is an offline-first mobile app. There is <strong>no user account, no sign-up, and no cloud sync</strong>. Your session data is meant to stay on your phone.</p>
-
-<h3>2. Why there is no “server-side” security risk for your session data</h3>
-
-<p><strong>We do not operate a backend that stores your plans, logs, participant names, or notes.</strong> Because user-generated content is <strong>local only</strong>, there is <strong>no exposure of that data through our servers</strong> — there are no application servers receiving your session or participant information. Security questions common to cloud apps (breaches of a central database holding your data, account takeover against our API) <strong>do not apply</strong> to your app-managed session data in the way they would for a synced service.</p>
-
-<p>Typical risks that remain are those inherent to any app that stores data on a physical device (e.g., device loss, someone unlocking the phone, OS-level issues). Optional app lock and device passcodes help reduce access by others.</p>
-
-<h3>3. Data storage and transmission</h3>
-
-<h4>3.1 Local-first, no sync</h4>
-
-<ul>
-  <li><strong>No cloud sync and no shared accounts</strong> — by design.</li>
-  <li><strong>No transmission of your plans, logs, participant names, or MoM text</strong> to us for app functionality.</li>
-  <li><strong>Primary data</strong> lives in on-device SQLite.</li>
-</ul>
-
-<h4>3.2 Network use</h4>
-
-<ul>
-  <li>The main outbound network activity described for normal operation is <strong>EAS Update</strong> polling for over-the-air JavaScript updates. That does not send your session content to us.</li>
-  <li>When you use the system share sheet, sharing is between your device and the app you choose (Messages, Mail, etc.) — not a dedicated Sarathi upload server for your logs.</li>
-</ul>
-
-<h3>4. Data collected and stored (on device)</h3>
-
-<table>
-  <thead>
-    <tr>
-      <th>Category</th>
-      <th>Examples</th>
-      <th>Notes</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Plans &amp; activities</td>
-      <td>Step names, durations, ordering</td>
-      <td>Immutable plans once saved</td>
-    </tr>
-    <tr>
-      <td>Session logs</td>
-      <td>Plan reference, start/end times</td>
-      <td>Core fields immutable after creation</td>
-    </tr>
-    <tr>
-      <td>Participants</td>
-      <td>Counts by category; optional names in name mode</td>
-      <td>Names are not placed on share cards</td>
-    </tr>
-    <tr>
-      <td>Notes &amp; metadata</td>
-      <td>MoM text, custom fields</td>
-      <td>Editable enrichments on logs</td>
-    </tr>
-    <tr>
-      <td>Settings</td>
-      <td>Security choice, participant categories</td>
-      <td>Stored locally</td>
-    </tr>
-  </tbody>
-</table>
-
-<h3>5. Privacy characteristics</h3>
-
-<ul>
-  <li><strong>No analytics, no telemetry, no crash reporting</strong> in the MVP (as stated in product documentation).</li>
-  <li><strong>Share cards never show participant names</strong> when names were captured — only totals appear for name-mode logs.</li>
-  <li><strong>No sale of personal data</strong> — we do not operate an ad or data-broker pipeline for app content.</li>
-</ul>
-
-<h3>6. Data lifecycle</h3>
-
-<ul>
-  <li>Data remains on the device until you delete it in the app or remove the app.</li>
-  <li>Uninstalling the app removes local app data unless the OS provides separate backup behavior outside our control.</li>
-</ul>
-
-<h3>7. Summary</h3>
-
-<ul>
-  <li><strong>Local session data:</strong> Plans, logs, and optional participant details are stored on your device; we do not sync them to our infrastructure.</li>
-  <li><strong>No server-side repository of your session content</strong> — so no breach of “our cloud database” of your sessions.</li>
-  <li><strong>Minimal tracking:</strong> No analytics/telemetry/crash reporting as described for the MVP.</li>
-  <li><strong>Sharing:</strong> Share cards omit names in name mode; export is rendered on-device.</li>
-  <li><strong>Updates:</strong> OTA updates may fetch JS bundles; they are not a channel for uploading your private log content.</li>
-</ul>
-
-<hr />
-
-<p><em>For support inquiries, contact us at <a href="mailto:sukashi.labs+support@gmail.com">sukashi.labs+support@gmail.com</a>.</em></p>
+<p><em>For support inquiries, contact us at <a href="mailto:sukashi.labs+support@gmail.com">sukashi.labs+support@gmail.com</a>. See also the <a href="{{ site.baseurl }}/sanchalan/privacy/">privacy policy</a>.</em></p>
