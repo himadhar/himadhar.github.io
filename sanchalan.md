@@ -54,7 +54,7 @@ Sanchalan — Samay Sarathi</h2>
 <h3>Library</h3>
 
 <ul>
-  <li><strong>Activities:</strong> create activities with a name and default duration. Three seed activities (Warm-up, Main activity, Break) let you run a session immediately.</li>
+  <li><strong>Activities:</strong> create activities with a name and default duration. Four starter activities (Warm-up, Story time, Break, Quiet time) let you run a session immediately.</li>
   <li><strong>Games:</strong> a built-in collection of games grouped by category, each with a description and optional meaning and aim. Add, edit, and reorder your own games and categories.</li>
   <li><strong>Personal:</strong> your own items, such as yoga or meditation, to attach to scheduled sessions.</li>
   <li>Activities are copied into plan steps when you build a plan — editing an activity later does not change plans that already used it.</li>
