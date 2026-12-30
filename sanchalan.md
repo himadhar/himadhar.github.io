@@ -73,7 +73,7 @@ Sanchalan — Samay Sarathi</h2>
 <ul>
   <li>Schedule any plan for a specific date and time, as often as you like.</li>
   <li>Add notes to each activity in a schedule (for example, “Yoga with John”) and attach games or personal items.</li>
-  <li>Upcoming schedules appear on the Plans tab; reminders arrive 15 minutes before and at the start time.</li>
+  <li>Upcoming schedules appear on the Plans tab; reminders arrive 30 minutes and 1 minute before the start.</li>
   <li>A session started from a schedule shows each activity’s notes and attached items while it runs.</li>
 </ul>
 
